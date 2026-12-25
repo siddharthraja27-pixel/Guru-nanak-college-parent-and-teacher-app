@@ -1,5 +1,7 @@
 # Guru-Nanak-College-Parent-App
 
+**Live app:** https://guru-nanak-college-parent-app.vercel.app
+
 Bilingual (English & Tamil) Parent Portal & Teacher web app / PWA for Guru Nanak College built with React, TypeScript, and Vite in a clean **Uber-inspired black-and-white UI**.
 
 ## Features
